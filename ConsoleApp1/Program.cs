@@ -3,7 +3,7 @@
     internal class Program
     {
         static void Main(string[] args)
-        {
+
 
             // alistirma1.Calistir();
             // Alistirma2.Calistir();
