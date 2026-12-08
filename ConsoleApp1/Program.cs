@@ -18,7 +18,16 @@
             Console.Write("Bir Sayı Giriniz..\n");
             int sayi = int.Parse(Console.ReadLine());
 
-            int gun = (Gunler)sayi;
+            Gunler gun = (Gunler)sayi;
+
+            switch(gun)
+            {
+                case Gunler.Pazar:
+                case Gunler.Cumartesi:
+                    Console.WriteLine("Hafta sonu,dinlen");
+                    break;
+                
+            }
 
 
 
